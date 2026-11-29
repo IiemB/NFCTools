@@ -106,7 +106,7 @@ Perangkat baris perintah dengan hak akses root yang dapat diakses melalui Termin
 nfctools emulate <slot 1-4 | uuid | uid | nama>  # Mulai emulasi tag (tanpa perlu slot)
 nfctools stop                                    # Hentikan emulasi yang sedang berjalan
 nfctools list [-v]                               # Tampilkan kartu tersimpan dan penugasan slot
-nfctools show <slot 1-4 | uuid | uid | nama> [--json]  # Tampilkan properti dan rekaman NDEF kartu
+nfctools show <slot 1-4 | uuid | uid | nama>     # Tampilkan properti dan rekaman kartu
 nfctools assign <slot 1-4> <nama|uid|uuid|none>  # Tetapkan kartu ke slot Pusat Kontrol
 nfctools autostop [5-30]                         # Lihat atau ubah batas waktu auto-stop (detik)
 nfctools config                                  # Tampilkan konfigurasi slot dan auto-stop

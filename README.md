@@ -110,7 +110,7 @@ A privileged command-line tool accessible via Terminal or SSH:
 nfctools emulate <tile 1-4 | uuid | uid | name>   # Start emulating a tag (no tile needed)
 nfctools stop                                     # Stop the active emulation
 nfctools list [-v]                                # List saved tags and tile assignments
-nfctools show <tile 1-4 | uuid | uid | name> [--json]  # Show a tag's properties and NDEF records
+nfctools show <tile 1-4 | uuid | uid | name>      # Show a tag's properties and records
 nfctools assign <tile 1-4> <name|uid|uuid|none>   # Assign a tag to a Control Center tile
 nfctools autostop [5-30]                          # Get or set the auto-stop countdown (default 10)
 nfctools config                                   # Show tile and auto-stop settings
