@@ -210,12 +210,11 @@
 "diag.hwtest.optionReader" = "Test with a Reader or Phone";
 "diag.hwtest.optionReaderDetail" = "A door reader, payment terminal, or a phone with an NFC reader app.";
 "diag.hwtest.starting" = "Turning NFC on…";
-"diag.hwtest.testingTitle" = "Testing…";
-"diag.hwtest.cancel" = "Cancel Test";
-"diag.hwtest.hintTag" = "Hold a tag flat against the top back edge of your iPhone and keep it still.";
+"diag.hwtest.hintTag" = "Hold a tag flat against the top back edge of your iPhone.";
 "diag.hwtest.hintReader" = "Touch the top of your iPhone to the reader, or to the other phone's NFC area.";
-"diag.hwtest.footerTesting" = "NFC is on. The test stops by itself when something is detected or after 15 seconds.";
-"diag.hwtest.secondsLeft" = "%d s left";
+"diag.hwtest.secondsLeft" = "%d seconds left";
+"diag.hwtest.liveTag" = "Testing with a Tag…";
+"diag.hwtest.liveReader" = "Waiting for a Reader…";
 "diag.agreePrefix" = "By continuing, you agree to the ";
 "diag.agreeLink" = "Terms of Use and Privacy Policy";
 

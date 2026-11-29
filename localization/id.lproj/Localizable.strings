@@ -210,12 +210,11 @@
 "diag.hwtest.optionReader" = "Uji dengan Pembaca atau Ponsel";
 "diag.hwtest.optionReaderDetail" = "Pembaca pintu, mesin pembayaran, atau ponsel dengan aplikasi pembaca NFC.";
 "diag.hwtest.starting" = "Menyalakan NFC…";
-"diag.hwtest.testingTitle" = "Menguji…";
-"diag.hwtest.cancel" = "Batalkan Uji";
-"diag.hwtest.hintTag" = "Tempelkan tag rata ke bagian atas belakang iPhone kamu dan jangan digerakkan.";
+"diag.hwtest.hintTag" = "Tempelkan tag rata ke bagian atas belakang iPhone kamu.";
 "diag.hwtest.hintReader" = "Tempelkan bagian atas iPhone kamu ke pembaca, atau ke area NFC ponsel lain.";
-"diag.hwtest.footerTesting" = "NFC sedang menyala. Pengujian berhenti sendiri saat ada yang terdeteksi atau setelah 15 detik.";
-"diag.hwtest.secondsLeft" = "%d dtk lagi";
+"diag.hwtest.secondsLeft" = "%d detik lagi";
+"diag.hwtest.liveTag" = "Menguji dengan Tag…";
+"diag.hwtest.liveReader" = "Menunggu Pembaca…";
 "diag.agreePrefix" = "Dengan melanjutkan, kamu menyetujui ";
 "diag.agreeLink" = "Ketentuan Penggunaan dan Kebijakan Privasi";
 
