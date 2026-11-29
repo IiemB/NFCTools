@@ -126,8 +126,11 @@ Pengguna telah mengonfirmasi bahwa semua fitur berfungsi di perangkat berikut (m
 
 | Perangkat | Model | iOS |
 | --- | --- | --- |
+| iPhone 6s | iPhone8,1 | 15.8.8 |
 | iPhone 11 | iPhone12,1 | 16.3 |
+| iPhone SE Gen2 | iPhone12,8 | 16.4.1 |
 | iPhone 12 mini | iPhone13,1 | 16.1.2 |
+| iPhone 13 Pro | iPhone14,2 | 17.0 |
 | iPhone 14 Pro Max | iPhone15,3 | 16.6.1 |
 | iPhone 15 Pro | iPhone16,1 | 17.0 |
 
@@ -167,7 +170,7 @@ di [panduannya](localization/README.md) (dalam bahasa Inggris).
 
 ## ☕ Dukungan
 
-NFC Tools gratis — tanpa iklan, akun, atau analitik. Jika aplikasi ini bermanfaat bagi Anda dan ingin mendukung pengembangannya, Anda bisa mentraktir saya kopi di Ko-fi. Sekecil apa pun sangat berarti. Anda juga bisa membantu dengan memberi bintang pada repo dan mengirim laporan. Terima kasih!
+NFCTools gratis — tanpa iklan, akun, atau analitik. Jika aplikasi ini bermanfaat bagi Anda dan ingin mendukung pengembangannya, Anda bisa mentraktir saya kopi di Ko-fi. Sekecil apa pun sangat berarti. Anda juga bisa membantu dengan memberi bintang pada repo dan mengirim laporan. Terima kasih!
 
 [![Dukung saya di Ko-fi](https://ko-fi.com/img/githubbutton_sm.svg)](https://ko-fi.com/iiemb)
 
