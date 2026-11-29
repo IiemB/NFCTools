@@ -215,6 +215,12 @@
 "diag.hwtest.secondsLeft" = "%d seconds left";
 "diag.hwtest.liveTag" = "Testing with a Tag…";
 "diag.hwtest.liveReader" = "Waiting for a Reader…";
+"diag.hwtest.secondsLeftOne" = "1 second left";
+"diag.hwtest.foundTag" = "Tag Found";
+"diag.hwtest.foundReader" = "Reader Found";
+"diag.hwtest.foundMessage" = "Your iPhone's NFC chip picked it up.";
+"diag.hwtest.foundIn" = "Detected in %d seconds";
+"diag.hwtest.foundInOne" = "Detected in 1 second";
 "diag.agreePrefix" = "By continuing, you agree to the ";
 "diag.agreeLink" = "Terms of Use and Privacy Policy";
 

@@ -215,6 +215,12 @@
 "diag.hwtest.secondsLeft" = "%d detik lagi";
 "diag.hwtest.liveTag" = "Menguji dengan Tag…";
 "diag.hwtest.liveReader" = "Menunggu Pembaca…";
+"diag.hwtest.secondsLeftOne" = "1 detik lagi";
+"diag.hwtest.foundTag" = "Tag Terdeteksi";
+"diag.hwtest.foundReader" = "Pembaca Terdeteksi";
+"diag.hwtest.foundMessage" = "Chip NFC iPhone kamu berhasil mendeteksinya.";
+"diag.hwtest.foundIn" = "Terdeteksi dalam %d detik";
+"diag.hwtest.foundInOne" = "Terdeteksi dalam 1 detik";
 "diag.agreePrefix" = "Dengan melanjutkan, kamu menyetujui ";
 "diag.agreeLink" = "Ketentuan Penggunaan dan Kebijakan Privasi";
 
