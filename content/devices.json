@@ -1,11 +1,44 @@
 {
   "devices": [
-    { "name": "iPhone 6s", "model": "iPhone8,1", "ios": "15.8.8" },
-    { "name": "iPhone 11", "model": "iPhone12,1", "ios": "16.3" },
-    { "name": "iPhone SE Gen2", "model": "iPhone12,8", "ios": "16.4.1" },
-    { "name": "iPhone 12 mini", "model": "iPhone13,1", "ios": "16.1.2" },
-    { "name": "iPhone 13 Pro", "model": "iPhone14,2", "ios": "17.0" },
-    { "name": "iPhone 14 Pro Max", "model": "iPhone15,3", "ios": "16.6.1" },
-    { "name": "iPhone 15 Pro", "model": "iPhone16,1", "ios": "17.0" }
+    {
+      "name": "iPhone 6s",
+      "model": "iPhone8,1",
+      "ios": "15.8.8"
+    },
+    {
+      "name": "iPhone 7",
+      "model": "iPhone9,1",
+      "ios": "15.8.8"
+    },
+    {
+      "name": "iPhone 11",
+      "model": "iPhone12,1",
+      "ios": "16.3"
+    },
+    {
+      "name": "iPhone SE Gen2",
+      "model": "iPhone12,8",
+      "ios": "16.4.1"
+    },
+    {
+      "name": "iPhone 12 mini",
+      "model": "iPhone13,1",
+      "ios": "16.1.2"
+    },
+    {
+      "name": "iPhone 13 Pro",
+      "model": "iPhone14,2",
+      "ios": "17.0"
+    },
+    {
+      "name": "iPhone 14 Pro Max",
+      "model": "iPhone15,3",
+      "ios": "16.6.1"
+    },
+    {
+      "name": "iPhone 15 Pro",
+      "model": "iPhone16,1",
+      "ios": "17.0"
+    }
   ]
 }
