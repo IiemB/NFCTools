@@ -124,6 +124,7 @@ nfctools help                                    # Bantuan (dan tanggal kedaluwa
 ### Perangkat yang Sudah Terkonfirmasi Berfungsi
 Pengguna telah mengonfirmasi bahwa semua fitur berfungsi di perangkat berikut (melalui kartu check-in di Beranda):
 
+<!-- devices:start -->
 | Perangkat | Model | iOS |
 | --- | --- | --- |
 | iPhone 6s | iPhone8,1 | 15.8.8 |
@@ -133,6 +134,7 @@ Pengguna telah mengonfirmasi bahwa semua fitur berfungsi di perangkat berikut (m
 | iPhone 13 Pro | iPhone14,2 | 17.0 |
 | iPhone 14 Pro Max | iPhone15,3 | 16.6.1 |
 | iPhone 15 Pro | iPhone16,1 | 17.0 |
+<!-- devices:end -->
 
 ### Aplikasi Utama (`.ipa`)
 - **Kompatibilitas**: iOS 15.0 ke atas (iOS 18 ke atas masih dalam tahap pengujian)

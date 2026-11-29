@@ -8,6 +8,7 @@
 
 **Changed**
 - On iOS 15, Diagnostics now shows a warning for Emulating Tags, because emulation on iOS 15 has only been tested on a few iPhones. If you try it, please send a report from Diagnostics.
+- Diagnostics now shows iPhone Model as supported for every iPhone in the README's Confirmed Working Devices list, and picks up newly confirmed iPhones without an app update.
 
 ## 0.7.15
 
