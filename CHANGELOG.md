@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.7.16
+
+**Added**
+- Test your iPhone's NFC hardware: in Settings › Diagnostics, under NFC Hardware, choose Test with a Tag or Card, or Test with a Reader or Phone. Hold it near your iPhone to check that its NFC chip picks it up. If nothing is detected, it tells you how to check with Apple's own NFC scan.
+
 ## 0.7.15
 
 **Added**
