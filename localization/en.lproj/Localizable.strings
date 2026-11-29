@@ -167,6 +167,7 @@
 "diag.reading.fail" = "Reading tags isn't available on this iPhone.";
 "diag.emulation.title" = "Emulating Tags";
 "diag.emulation.pass" = "Ready to emulate tags.";
+"diag.emulation.warning" = "Emulating tags on iOS 15 has only been tested on a few iPhones, so it may not work. If you try it, please send a report.";
 "diag.emulation.fail" = "Emulating tags isn't available on this iPhone.";
 "diag.hardware.title" = "NFC Chip";
 "diag.hardware.pass" = "NFC chip found.";

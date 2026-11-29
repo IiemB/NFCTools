@@ -167,6 +167,7 @@
 "diag.reading.fail" = "Membaca tag tidak tersedia di iPhone ini.";
 "diag.emulation.title" = "Emulasi Tag";
 "diag.emulation.pass" = "Siap mengemulasi tag.";
+"diag.emulation.warning" = "Emulasi tag di iOS 15 baru diuji di sedikit iPhone, jadi mungkin tidak berfungsi. Kalau kamu mencobanya, kirimkan laporan.";
 "diag.emulation.fail" = "Emulasi tag tidak tersedia di iPhone ini.";
 "diag.hardware.title" = "Chip NFC";
 "diag.hardware.pass" = "Chip NFC ditemukan.";
