@@ -193,7 +193,6 @@
 "diag.plus.version" = "Version %@";
 "diag.plus.pass" = "Installed. Control Center shortcuts are available.";
 "diag.plus.info" = "Not installed. It's optional and adds Control Center shortcuts on jailbroken iPhones.";
-"diag.new" = "NEW";
 "diag.hwtest.header" = "NFC Hardware";
 "diag.hwtest.title" = "NFC Hardware";
 "diag.hwtest.footer" = "Checks that your iPhone's NFC chip picks up a tag or reader. Have one ready; NFC turns on for up to 15 seconds.";

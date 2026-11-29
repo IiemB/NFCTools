@@ -193,7 +193,6 @@
 "diag.plus.version" = "Versi %@";
 "diag.plus.pass" = "Terinstal. Pintasan Pusat Kontrol tersedia.";
 "diag.plus.info" = "Tidak terinstal. Opsional, menambahkan pintasan Pusat Kontrol pada iPhone yang di-jailbreak.";
-"diag.new" = "BARU";
 "diag.hwtest.header" = "Perangkat Keras NFC";
 "diag.hwtest.title" = "Perangkat Keras NFC";
 "diag.hwtest.footer" = "Memeriksa apakah chip NFC iPhone kamu bisa mendeteksi tag atau pembaca. Siapkan salah satunya; NFC akan menyala paling lama 15 detik.";
