@@ -3,6 +3,7 @@
 ## 0.7.16
 
 **Added**
+- Emulated tags now keep what a reader writes to them. If another phone or a reader writes new data to a tag you're emulating, it's saved to that tag right away, and the emulation screen shows "Saved what the reader wrote".
 - Test your iPhone's NFC hardware: in Settings › Diagnostics, under NFC Hardware, choose Test with a Tag or Card, or Test with a Reader or Phone. Hold it near your iPhone to check that its NFC chip picks it up. If nothing is detected, it tells you how to check with Apple's own NFC scan.
 
 ## 0.7.15

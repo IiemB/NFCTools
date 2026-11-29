@@ -231,6 +231,7 @@
 "emulate.pillNdef" = "Emulating · NDEF";
 "emulate.pillHce" = "Emulating · HCE";
 "emulate.holdNearReader" = "Hold your iPhone near the reader";
+"emulate.readerWriteSaved" = "Saved what the reader wrote · %d bytes";
 
 /* Export */
 "export.emptyMessage" = "Save or create at least one tag before exporting.";

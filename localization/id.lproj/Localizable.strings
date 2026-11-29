@@ -231,6 +231,7 @@
 "emulate.pillNdef" = "Emulasi · NDEF";
 "emulate.pillHce" = "Emulasi · HCE";
 "emulate.holdNearReader" = "Dekatkan iPhone ke pembaca";
+"emulate.readerWriteSaved" = "Tersimpan dari pembaca · %d byte";
 
 /* Export */
 "export.emptyMessage" = "Simpan atau buat setidaknya satu tag sebelum mengekspor.";
