@@ -131,6 +131,7 @@ Pengguna telah mengonfirmasi bahwa semua fitur berfungsi di perangkat berikut (m
 | iPhone 6s | iPhone8,1 | 15.8.8 |
 | iPhone 11 | iPhone12,1 | 16.3 |
 | iPhone 11 Pro Max | iPhone12,5 | 18.3.2 |
+| iPhone SE Gen2 | iPhone12,8 | 15.4.1 |
 | iPhone SE Gen2 | iPhone12,8 | 16.4.1 |
 | iPhone 12 mini | iPhone13,1 | 16.1.2 |
 | iPhone 13 Pro | iPhone14,2 | 17.0 |
