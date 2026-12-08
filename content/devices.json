@@ -23,6 +23,11 @@
     {
       "name": "iPhone SE Gen2",
       "model": "iPhone12,8",
+      "ios": "15.4.1"
+    },
+    {
+      "name": "iPhone SE Gen2",
+      "model": "iPhone12,8",
       "ios": "16.4.1"
     },
     {
