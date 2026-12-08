@@ -141,6 +141,7 @@ Users have confirmed that everything works on these devices (via the check-in ca
 | iPhone 12 mini | iPhone13,1 | 16.1.2 |
 | iPhone 13 Pro | iPhone14,2 | 17.0 |
 | iPhone 14 Pro Max | iPhone15,3 | 16.6.1 |
+| iPhone 14 Pro Max | iPhone15,3 | 17.0 |
 | iPhone 15 Pro | iPhone16,1 | 17.0 |
 <!-- devices:end -->
 

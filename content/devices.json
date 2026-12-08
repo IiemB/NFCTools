@@ -46,6 +46,11 @@
       "ios": "16.6.1"
     },
     {
+      "name": "iPhone 14 Pro Max",
+      "model": "iPhone15,3",
+      "ios": "17.0"
+    },
+    {
       "name": "iPhone 15 Pro",
       "model": "iPhone16,1",
       "ios": "17.0"
