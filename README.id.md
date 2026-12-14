@@ -139,6 +139,7 @@ Pengguna telah mengonfirmasi bahwa semua fitur berfungsi di perangkat berikut (m
 | iPhone 13 Pro | iPhone14,2 | 17.0 |
 | iPhone 14 | iPhone14,7 | 16.6 |
 | iPhone 14 Pro Max | iPhone15,3 | 16.6.1 |
+| iPhone 14 Pro Max | iPhone15,3 | 17.0 |
 | iPhone 15 Pro | iPhone16,1 | 17.0 |
 <!-- devices:end -->
 
