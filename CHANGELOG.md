@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.7.17
+
+**Fixed**
+- Emulation could show a random ID on some readers instead of your tag's UID. Your iPhone also answered as a different kind of card (NFC Type B), and readers that picked that one got a random ID. It now answers only as your saved tag (report `4B131908`). This applies to the app and to NFCTools Plus.
+
 ## 0.7.16
 
 **Added**
