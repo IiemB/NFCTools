@@ -64,6 +64,11 @@
       "name": "iPhone 15 Pro",
       "model": "iPhone16,1",
       "ios": "17.0"
+    },
+    {
+      "name": "iPhone 15 Pro Max",
+      "model": "iPhone16,2",
+      "ios": "17.3.1"
     }
   ]
 }
