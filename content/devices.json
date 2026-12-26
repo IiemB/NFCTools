@@ -21,6 +21,11 @@
       "ios": "16.7.16"
     },
     {
+      "name": "iPhone XR",
+      "model": "iPhone11,8",
+      "ios": "17.2.1"
+    },
+    {
       "name": "iPhone 11",
       "model": "iPhone12,1",
       "ios": "16.3"

@@ -132,6 +132,7 @@ Pengguna telah mengonfirmasi bahwa semua fitur berfungsi di perangkat berikut (m
 | iPhone 7 | iPhone9,3 | 15.8.4 |
 | iPhone 7 | iPhone9,3 | 15.8.8 |
 | iPhone 8 | iPhone10,4 | 16.7.16 |
+| iPhone XR | iPhone11,8 | 17.2.1 |
 | iPhone 11 | iPhone12,1 | 16.3 |
 | iPhone 11 Pro Max | iPhone12,5 | 18.3.2 |
 | iPhone SE Gen2 | iPhone12,8 | 15.4.1 |
