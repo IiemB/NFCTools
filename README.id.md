@@ -141,6 +141,7 @@ Pengguna telah mengonfirmasi bahwa semua fitur berfungsi di perangkat berikut (m
 | iPhone 14 Pro Max | iPhone15,3 | 16.6.1 |
 | iPhone 14 Pro Max | iPhone15,3 | 17.0 |
 | iPhone 15 Pro | iPhone16,1 | 17.0 |
+| iPhone 15 Pro Max | iPhone16,2 | 17.3.1 |
 <!-- devices:end -->
 
 ### Aplikasi Utama (`.ipa`)
