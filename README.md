@@ -1,7 +1,11 @@
 
-> [!INFO]
-> The next release will be the first stable release. It will be released on December 29, 2026. I'm still fixing and improving some of the code while I'm on vacation. I apologize for the delay.
+> [!NOTE]
+> The next release will be the first stable release. 
+> It will be released on December 29, 2026. I'm still fixing and improving some of the code while I'm on vacation. 
+> I apologize for the delay.
+
 ---
+
 <p align="center">
   <img src="content/banner.png" alt="NFCTools: read, emulate and organize NFC tags on your iPhone">
 </p>
