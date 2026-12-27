@@ -1,11 +1,3 @@
-
-> [!NOTE]
-> The next release will be the first stable release. 
-> It will be released on December 29, 2026. I'm still fixing and improving some of the code while I'm on vacation. 
-> I apologize for the delay.
-
----
-
 <p align="center">
   <img src="content/banner.png" alt="NFCTools: read, emulate and organize NFC tags on your iPhone">
 </p>
@@ -26,8 +18,8 @@
 
 > [!NOTE]
 > Some releases are **beta builds**, used to try out new features and gather feedback. They are marked *beta* on the
-> Releases page, in the file name, and in the app. A beta build of the app and the tweak **works for 14 days after it
-> was built**. After that, the app shows an update screen and the tweak and CLI stop emulating. Download the newest
+> Releases page, in the file name, and in the app. A beta build of the app and the tweak **works for a limited time
+> after it was built** (usually 14 days; the end date is in the release notes and in the app's Settings). After that, the app shows an update screen and the tweak and CLI stop emulating. Download the newest
 > build from **[Releases](https://github.com/IiemB/NFCTools/releases/latest)** to keep going. Regular builds don't expire.
 
 ---
