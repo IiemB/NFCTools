@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.7.18
+
+**Changed**
+- Beta builds no longer always end after 14 days. Each beta can now run for a different length of time; the end date is shown in Settings and in the release notes.
+
 ## 0.7.17
 
 **Fixed**

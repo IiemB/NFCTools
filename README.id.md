@@ -15,7 +15,7 @@
 ---
 
 > [!NOTE]
-> Beberapa rilis merupakan **versi beta** yang digunakan untuk menguji fitur baru serta mengumpulkan masukan. Versi ini ditandai dengan label *beta* pada halaman Rilis, nama berkas, dan di dalam aplikasi. Versi beta dari aplikasi dan tweak **berfungsi selama 14 hari sejak dibuat**. Setelah itu, aplikasi akan menampilkan layar pembaruan dan fitur emulasi pada tweak/CLI akan dinonaktifkan. Unduh versi terbaru dari **[Rilis](https://github.com/IiemB/NFCTools/releases/latest)** untuk melanjutkan. Rilis reguler (non-beta) tidak memiliki masa kedaluwarsa.
+> Beberapa rilis merupakan **versi beta** yang digunakan untuk menguji fitur baru serta mengumpulkan masukan. Versi ini ditandai dengan label *beta* pada halaman Rilis, nama berkas, dan di dalam aplikasi. Versi beta dari aplikasi dan tweak **berfungsi selama waktu terbatas sejak dibuat** (biasanya 14 hari; tanggal berakhirnya ada di catatan rilis dan di Pengaturan aplikasi). Setelah itu, aplikasi akan menampilkan layar pembaruan dan fitur emulasi pada tweak/CLI akan dinonaktifkan. Unduh versi terbaru dari **[Rilis](https://github.com/IiemB/NFCTools/releases/latest)** untuk melanjutkan. Rilis reguler (non-beta) tidak memiliki masa kedaluwarsa.
 
 ---
 
