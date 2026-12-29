@@ -1,5 +1,13 @@
 # Changelog
 
+## 0.7.19
+
+**Fixed**
+- iPhone 6, 6s and SE (1st generation) now explain that they can't read tags. Apple only allows tag reading on iPhone 7 and newer, but Diagnostics said "Ready to read tags" and Scan Tag only showed "Feature Not Supported". Diagnostics now shows Reading Tags as unavailable on these iPhones, and Scan Tag tells you why. Emulating tags may still work (report `E19CEB18`).
+
+**Changed**
+- The iPhone 6s is now listed as "emulation only" in the README's Confirmed Working Devices list.
+
 ## 0.7.18
 
 **Changed**

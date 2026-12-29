@@ -128,7 +128,7 @@ Pengguna telah mengonfirmasi bahwa semua fitur berfungsi di perangkat berikut (m
 <!-- devices:start -->
 | Perangkat | Model | iOS |
 | --- | --- | --- |
-| iPhone 6s | iPhone8,1 | 15.8.8 |
+| iPhone 6s (hanya emulasi) | iPhone8,1 | 15.8.8 |
 | iPhone 7 | iPhone9,3 | 15.8.4 |
 | iPhone 7 | iPhone9,3 | 15.8.8 |
 | iPhone 8 | iPhone10,4 | 16.7.16 |

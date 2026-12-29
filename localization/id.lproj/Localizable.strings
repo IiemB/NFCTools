@@ -327,6 +327,7 @@
 "reader.failedBusy" = "Layanan NFC menolak sesi pembaca (Busy). Memulai ulang perangkat mungkin membantu. Kalau terus terjadi, kirim laporan dari Diagnostik supaya kami bisa memeriksanya.";
 "reader.failedTimeout" = "Layanan NFC tidak merespons. Coba lagi. Kalau terus terjadi, mulai ulang perangkat lalu kirim laporan dari Diagnostik.";
 "reader.failedSandboxed" = "NFC Tools tidak bisa mengakses layanan NFC karena berjalan dalam sandbox. Pasang aplikasi dengan TrollStore. Pemasang lain (sideload, LiveContainer, AltStore) tidak didukung.";
+"reader.failedUnsupported" = "iPhone ini tidak bisa membaca tag NFC. Apple hanya mengizinkan pembacaan tag di iPhone 7 dan yang lebih baru. Emulasi tag mungkin tetap berfungsi.";
 "reader.failedGeneric" = "Sesi pembaca tidak bisa dimulai (%@).";
 
 /* Records */

@@ -327,6 +327,7 @@
 "reader.failedBusy" = "The NFC service refused the reader session (Busy). Restarting the device may help. If it keeps happening, send a report from Diagnostics so we can look into it.";
 "reader.failedTimeout" = "The NFC service didn't answer. Try again; if it keeps happening, restart the device and send a report from Diagnostics.";
 "reader.failedSandboxed" = "NFC Tools can't reach the NFC service because it is sandboxed. Install the app with TrollStore; other installers (sideloading, LiveContainer, AltStore) are not supported.";
+"reader.failedUnsupported" = "This iPhone can't read NFC tags. Apple only allows tag reading on iPhone 7 and newer. Emulating tags may still work.";
 "reader.failedGeneric" = "The reader session could not start (%@).";
 
 /* Records */

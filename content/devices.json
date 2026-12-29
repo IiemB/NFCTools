@@ -3,7 +3,8 @@
     {
       "name": "iPhone 6s",
       "model": "iPhone8,1",
-      "ios": "15.8.8"
+      "ios": "15.8.8",
+      "emulationOnly": true
     },
     {
       "name": "iPhone 7",
