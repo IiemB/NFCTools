@@ -52,6 +52,11 @@
       "ios": "16.1.2"
     },
     {
+      "name": "iPhone 12 Pro Max",
+      "model": "iPhone13,4",
+      "ios": "17.0.1"
+    },
+    {
       "name": "iPhone 13 Pro",
       "model": "iPhone14,2",
       "ios": "17.0"

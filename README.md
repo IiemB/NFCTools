@@ -132,7 +132,7 @@ Users have confirmed that everything works on these devices (via the check-in ca
 <!-- devices:start -->
 | Device | Model | iOS |
 | --- | --- | --- |
-| iPhone 6s (emulation only) | iPhone8,1 | 15.8.8 |
+| iPhone 6s | iPhone8,1 | 15.8.8 |
 | iPhone 7 | iPhone9,3 | 15.8.4 |
 | iPhone 7 | iPhone9,3 | 15.8.8 |
 | iPhone 8 | iPhone10,4 | 16.7.16 |
@@ -142,6 +142,7 @@ Users have confirmed that everything works on these devices (via the check-in ca
 | iPhone SE Gen2 | iPhone12,8 | 15.4.1 |
 | iPhone SE Gen2 | iPhone12,8 | 16.4.1 |
 | iPhone 12 mini | iPhone13,1 | 16.1.2 |
+| iPhone 12 Pro Max | iPhone13,4 | 17.0.1 |
 | iPhone 13 Pro | iPhone14,2 | 17.0 |
 | iPhone 14 | iPhone14,7 | 16.6 |
 | iPhone 14 Pro Max | iPhone15,3 | 16.6 |
